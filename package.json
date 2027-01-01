@@ -15,8 +15,8 @@
   },
   "private": true,
   "dependencies": {
-    "@analogjs/content": "^2.9.1",
-    "@analogjs/router": "^2.9.1",
+    "@analogjs/content": "^3.0.0",
+    "@analogjs/router": "^3.0.0",
     "@angular/animations": "^21.2.25",
     "@angular/common": "^21.2.25",
     "@angular/compiler": "^21.2.25",
@@ -40,9 +40,9 @@
     "zone.js": "~0.16.3"
   },
   "devDependencies": {
-    "@analogjs/platform": "^2.9.1",
-    "@analogjs/vite-plugin-angular": "^2.9.1",
-    "@analogjs/vitest-angular": "^2.9.1",
+    "@analogjs/platform": "^3.0.0",
+    "@analogjs/vite-plugin-angular": "^3.0.0",
+    "@analogjs/vitest-angular": "^3.0.0",
     "@angular/build": "^21.2.29",
     "@angular/cli": "^21.2.29",
     "@angular/compiler-cli": "^21.2.25",
